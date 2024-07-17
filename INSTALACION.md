@@ -1,0 +1,5 @@
+# PASOS PARA LA INSTALACION
+
+1)
+2)
+3)
